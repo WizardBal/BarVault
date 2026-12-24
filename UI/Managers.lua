@@ -41,6 +41,7 @@ end
 
 local spellRanksMgr = Manager.Create({
   frameName = "BarVaultSpellRanksWindow",
+  icon = "INV_Misc_Book_03",
   title = "Spell ranks",
   width = 620,
   metaWidth = 112,
@@ -208,6 +209,7 @@ if Helper.MaxSpells then Helper.MaxSpells.OpenManager = Managers.OpenSpellRanks 
 
 local barProfilesMgr = Manager.Create({
   frameName = "BarVaultBarProfilesWindow",
+  icon = "INV_Misc_Book_09",
   title = "Bar profiles",
   width = 650,
   metaWidth = 116,
@@ -353,6 +355,7 @@ end
 
 local charactersMgr = Manager.Create({
   frameName = "BarVaultCharactersWindow",
+  icon = "INV_Misc_Gear_01",
   title = "Character settings copy & cleanup",
   width = 640,
   metaWidth = 158,
@@ -476,6 +479,7 @@ if Helper.Characters then Helper.Characters.OpenManager = Managers.OpenCharacter
 
 local diagnosticsMgr = Manager.Create({
   frameName = "BarVaultDiagnosticsWindow",
+  icon = "INV_Misc_Note_01",
   title = "Spell upgrade log",
   width = 640,
   metaWidth = 104,
