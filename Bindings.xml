@@ -1,0 +1,4 @@
+<Bindings>
+	<Binding name="BARVAULT_SETTINGS" category="BarVault">BarVault_Binding("settings")</Binding>
+	<Binding name="BARVAULT_UNLOCK" category="BarVault">BarVault_Binding("unlock")</Binding>
+</Bindings>

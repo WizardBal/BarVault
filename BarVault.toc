@@ -1,0 +1,28 @@
+## Interface: 16001
+## Title: BarVault
+## Notes: Save and swap named action bar profiles per character and spec—and keep every bar updated to your highest spell ranks automatically—for World of Warcraft: Forever.
+## Author: Bal
+## Version: 1.0.0
+## SavedVariables: BarVaultDB
+## OptionalDeps: ReadyToWork
+## IconTexture: Interface\AddOns\BarVault\Media\icon_barvault.png
+# ## X-Curse-Project-ID: YOUR_CURSE_PROJECT_ID
+# ## X-Wago-ID: YOUR_WAGO_PROJECT_ID
+
+Core\App.lua
+Core\Core.lua
+Core\Features.lua
+Core\Migrate.lua
+Core\Store.lua
+Core\Frames.lua
+MaxSpells.lua
+BarLayouts.lua
+BarSwap.lua
+UI\Widgets.lua
+UI\Manager.lua
+UI\Options.lua
+UI\Window.lua
+UI\Unlock.lua
+UI\MinimapButton.lua
+UI\Managers.lua
+UI\Entry.lua
