@@ -6,7 +6,7 @@
 ## SavedVariables: BarVaultDB
 ## OptionalDeps: ReadyToWork
 ## IconTexture: Interface\AddOns\BarVault\Media\icon_barvault.png
-# ## X-Curse-Project-ID: YOUR_CURSE_PROJECT_ID
+## X-Curse-Project-ID: 1899310
 # ## X-Wago-ID: YOUR_WAGO_PROJECT_ID
 
 Core\App.lua
